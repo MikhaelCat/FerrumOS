@@ -5,7 +5,7 @@
 [![Target SoC](https://img.shields.io/badge/SoC-MediaTek%20MT7620A-blue.svg)](https://www.mediatek.com/)
 [![Architecture](https://img.shields.io/badge/Arch-MIPS%2024KEc%20(600MHz)-orange.svg)]()
 [![Memory](https://img.shields.io/badge/RAM%2FFlash-64MB%20DDR2%20%2F%208MB%20SPI-green.svg)]()
-[![License](https://img.shields.io/badge/License-GPLv2%20%2F%20MIT-brightgreen.svg)]()
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved%20%7C%20No--AI-red.svg?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-v1.0.0--release-blue.svg)]()
 [![Test Suite](https://img.shields.io/badge/Tests-50%2F50%20Pass%20(100%25)-brightgreen.svg)]()
 
@@ -166,4 +166,4 @@ Detailed architectural specifications, verification reports, and operational man
 
 ## License
 
-FerrumOS components authored for this distribution are licensed under the MIT License. The Linux kernel, driver modules, and third-party tools retain their respective upstream licenses (GPLv2, BSD, Apache 2.0).
+Original FerrumOS components authored by [MikhaelCat](https://github.com/MikhaelCat) are **All Rights Reserved** — no unauthorized forking, copying, modification, redistribution, or AI/ML training/scraping without explicit written permission. See [`LICENSE`](LICENSE) (including EU DSM Directive Art. 4(3) TDM opt-out). The Linux kernel, driver modules, and third-party tools retain their respective upstream licenses (GPLv2, BSD, Apache 2.0).
